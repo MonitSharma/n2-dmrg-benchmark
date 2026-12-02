@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite both authors and the release version used."
+type: software
+title: "N₂ dissociation in cc-pVDZ: nine-geometry CAS(14e,28o) variational benchmark"
+authors:
+  - family-names: Sharma
+    given-names: Monit
+    affiliation: Singapore Management University
+  - family-names: Lau
+    given-names: Hoong Chuin
+    affiliation: Singapore Management University
+version: "1.0.0"
+repository-code: "https://github.com/MonitSharma/n2-dmrg-benchmark"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
