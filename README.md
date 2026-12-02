@@ -32,4 +32,6 @@ Replace `R3-00` with any directory name under [runs](benchmark/runs) and select 
 
 ## Citation and reuse
 
-Please cite **Monit Sharma and Hoong Chuin Lau**, *N₂ dissociation in cc-pVDZ: nine-geometry CAS(14e,28o) variational benchmark*, with the release version used. Credit the original QAT contributors when reusing their Hamiltonians or comparison results. [Citation metadata](CITATION.cff) · [Licenses and third-party attribution](NOTICE.md)
+Sharma, M., & Lau, H. C. (2026). *N₂ dissociation in cc-pVDZ: nine-geometry CAS(14e,28o) variational benchmark* (Version 1.0.0) [Dataset]. Zenodo. [DOI 10.5281/zenodo.24763156](https://doi.org/10.5281/zenodo.24763156)
+
+Please cite both authors and credit the original QAT contributors when reusing their Hamiltonians or comparison results. [Citation metadata](CITATION.cff) · [Licenses and third-party attribution](NOTICE.md)

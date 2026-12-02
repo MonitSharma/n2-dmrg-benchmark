@@ -10,6 +10,7 @@ authors:
     given-names: Hoong Chuin
     affiliation: Singapore Management University
 version: "1.0.0"
+doi: "10.5281/zenodo.24763156"
 repository-code: "https://github.com/MonitSharma/n2-dmrg-benchmark"
 license:
   - Apache-2.0
