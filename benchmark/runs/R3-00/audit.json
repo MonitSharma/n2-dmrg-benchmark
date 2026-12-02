@@ -1,0 +1,34 @@
+{
+  "all_passed": true,
+  "gate_1": {
+    "d_ecore_eh": 0.0,
+    "max_dg2_eh": 2.1094237467877974e-15,
+    "max_dh1_eh": 1.865174681370263e-14,
+    "orthogonality_err": 1.3322676295501878e-15,
+    "passed": true,
+    "qat_fcidump_sha256": "5c80d819ebedf73bfdc3c2a9c9507378aad82a15dd9b27096812194fee47e4fb",
+    "qat_sha256_match": true,
+    "run_fcidump_sha256": "d6a55d6e8548b148dfff7a7adcee35e6f9545cd490707fe648dd5c7ee782fa93",
+    "run_sha256_match": true,
+    "u_npz_sha256": "67923b7c3b23c48dcc9e472329c7a349d2a3c536e27c2a9640dc39abace54748",
+    "u_sha256_match": true
+  },
+  "gate_2_3_4": {
+    "bond_dim": 6000,
+    "delta_vs_polish_eh": -1.4210854715202004e-13,
+    "delta_vs_worker_replay_eh": 0.0,
+    "gate3_passed": true,
+    "gate4_passed": true,
+    "n_elec_rdm1_trace": 13.999999999999996,
+    "norm": 0.9999999999999991,
+    "replay_energy_eh": -108.96150974729332,
+    "replay_wall_s": 303.41,
+    "s2": -5.447142498985603e-16,
+    "source_polish_energy_eh": -108.96150974729318,
+    "worker_replay_energy_eh": -108.96150974729332
+  },
+  "geometry_angstrom": 3.0,
+  "peak_rss_gib": 7.735,
+  "timestamp_utc": "2026-11-28T02:42:18.703957+00:00",
+  "total_wall_s": 1102.75
+}

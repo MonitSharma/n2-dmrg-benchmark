@@ -1,0 +1,76 @@
+{
+  "points_all": [
+    {
+      "M": 1000,
+      "discarded_weight": 5.438644200484048e-07,
+      "energy_eh": -109.23223931766185
+    },
+    {
+      "M": 2000,
+      "discarded_weight": 1.5214661201283063e-07,
+      "energy_eh": -109.23237130393025
+    },
+    {
+      "M": 3000,
+      "discarded_weight": 5.400144186036295e-08,
+      "energy_eh": -109.2323854887947
+    },
+    {
+      "M": 4000,
+      "discarded_weight": 2.4740545923315464e-08,
+      "energy_eh": -109.23238936773859
+    },
+    {
+      "M": 5000,
+      "discarded_weight": 1.6816896710360261e-16,
+      "energy_eh": -109.23239039428435
+    }
+  ],
+  "points_2site_valid_dw": [
+    {
+      "M": 1000,
+      "discarded_weight": 5.438644200484048e-07,
+      "energy_eh": -109.23223931766185
+    },
+    {
+      "M": 2000,
+      "discarded_weight": 1.5214661201283063e-07,
+      "energy_eh": -109.23237130393025
+    },
+    {
+      "M": 3000,
+      "discarded_weight": 5.400144186036295e-08,
+      "energy_eh": -109.2323854887947
+    },
+    {
+      "M": 4000,
+      "discarded_weight": 2.4740545923315464e-08,
+      "energy_eh": -109.23238936773859
+    }
+  ],
+  "note": "Extrapolated limits use genuine 2-site discarded weights (dw > 1e-12) only; diagnostic estimates, NOT variational bounds.",
+  "linear_last_2": {
+    "extrapolated_eh": -109.23239264744645,
+    "slope_eh_per_dw": 132.564085987831,
+    "max_fit_residual_eh": 4.263256414560601e-14,
+    "delta_from_top_M_eh": -2.25316209423454e-06
+  },
+  "linear_last_3": {
+    "extrapolated_eh": -109.23239301890015,
+    "slope_eh_per_dw": 142.47666169633865,
+    "max_fit_residual_eh": 1.6383971512823337e-07,
+    "delta_from_top_M_eh": -2.6246158029152866e-06
+  },
+  "linear_all_ge_1000": {
+    "extrapolated_eh": -109.23240394830758,
+    "slope_eh_per_dw": 297.2755178011368,
+    "max_fit_residual_eh": 1.258508554258242e-05,
+    "delta_from_top_M_eh": -1.3554023226447498e-05
+  },
+  "last_step": {
+    "from_M": 4000,
+    "to_M": 5000,
+    "delta_eh": -1.0265457603964023e-06,
+    "delta_ueh": -1.0265457603964023
+  }
+}

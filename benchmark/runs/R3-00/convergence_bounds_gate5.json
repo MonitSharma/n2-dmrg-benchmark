@@ -1,0 +1,81 @@
+{
+  "points_all": [
+    {
+      "M": 1000,
+      "discarded_weight": 6.558725632699784e-06,
+      "energy_eh": -108.96124180477017
+    },
+    {
+      "M": 2000,
+      "discarded_weight": 9.519754186801679e-07,
+      "energy_eh": -108.96145660767883
+    },
+    {
+      "M": 3000,
+      "discarded_weight": 3.572353756722515e-07,
+      "energy_eh": -108.96149914019483
+    },
+    {
+      "M": 4000,
+      "discarded_weight": 1.4846654762424698e-07,
+      "energy_eh": -108.96150665868626
+    },
+    {
+      "M": 5000,
+      "discarded_weight": 1.3964184043732163e-16,
+      "energy_eh": -108.9615079683034
+    },
+    {
+      "M": 6000,
+      "discarded_weight": 3.362418956026572e-16,
+      "energy_eh": -108.96150951394013
+    }
+  ],
+  "points_2site_valid_dw": [
+    {
+      "M": 1000,
+      "discarded_weight": 6.558725632699784e-06,
+      "energy_eh": -108.96124180477017
+    },
+    {
+      "M": 2000,
+      "discarded_weight": 9.519754186801679e-07,
+      "energy_eh": -108.96145660767883
+    },
+    {
+      "M": 3000,
+      "discarded_weight": 3.572353756722515e-07,
+      "energy_eh": -108.96149914019483
+    },
+    {
+      "M": 4000,
+      "discarded_weight": 1.4846654762424698e-07,
+      "energy_eh": -108.96150665868626
+    }
+  ],
+  "note": "Extrapolated limits use genuine 2-site discarded weights (dw > 1e-12) only; diagnostic estimates, NOT variational bounds.",
+  "linear_last_2": {
+    "extrapolated_eh": -108.96151200548289,
+    "slope_eh_per_dw": 36.01347715052611,
+    "max_fit_residual_eh": 1.4210854715202004e-14,
+    "delta_from_top_M_eh": -2.491542758775722e-06
+  },
+  "linear_last_3": {
+    "extrapolated_eh": -108.96151872182992,
+    "slope_eh_per_dw": 64.32077049870261,
+    "max_fit_residual_eh": 3.3960195224835843e-06,
+    "delta_from_top_M_eh": -9.207889789308865e-06
+  },
+  "linear_all_ge_1000": {
+    "extrapolated_eh": -108.9615077183813,
+    "slope_eh_per_dw": 40.749223320817634,
+    "max_fit_residual_eh": 1.2318443538106294e-05,
+    "delta_from_top_M_eh": 1.7955588305085257e-06
+  },
+  "last_step": {
+    "from_M": 5000,
+    "to_M": 6000,
+    "delta_eh": -1.5456367350452638e-06,
+    "delta_ueh": -1.5456367350452638
+  }
+}

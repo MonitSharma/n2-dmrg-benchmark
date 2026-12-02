@@ -1,0 +1,11 @@
+{
+  "geometry_angstrom": 1.2,
+  "bond_dim": 6000,
+  "replay_energy_eh": -109.26858514208338,
+  "norm": 0.9999999999999998,
+  "s2": 2.338372110713339e-16,
+  "n_elec_rdm1_trace": 13.999999999999975,
+  "wall_s": 257.7415404319763,
+  "peak_rss_gib": 6.3525390625,
+  "passed": true
+}

@@ -1,0 +1,4 @@
+*.fcidump -text
+*.npz binary
+*.json -text
+*.csv text eol=lf
